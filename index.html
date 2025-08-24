@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700&family=Open+Sans:wght@500&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body id="bod">
+    <div class="card">
+      <h1>Password Generator</h1>
+      <label for="lengthofpassword">
+        Length of Password:
+        <input
+          type="number"
+          name="lengthofpassword"
+          id="lengthofpassword"
+          min="3"
+          max="15"
+        />
+      </label>
+      <fieldset>
+        <legend>Optional</legend>
+        <label for="uppercase">
+          Upper-casing
+          <input type="checkbox" name="uppercase" id="uppercase" checked/>
+        </label>
+        <label for="numbers">
+          Numbers
+          <input type="checkbox" name="numbers" id="numbers" checked/>
+        </label>
+        <label for="special">
+          Special Chars
+          <input type="checkbox" name="special" id="special" checked/>
+        </label>
+      </fieldset>
+      <button id="submit">Generate Password</button>
+    </div>
+    <script src="script.js"></script>
+  </body>
+</html>
